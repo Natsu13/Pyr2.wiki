@@ -4,3 +4,4 @@
 * function 	- define new function
 * static	- function modifer, can be use without instance
 * void		- return type void
+* external	- define external function
