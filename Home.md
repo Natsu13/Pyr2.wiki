@@ -1,1 +1,1 @@
-Welcome to the Pyr2 wiki!
+New type of Pyr Language more optimized and writed in C# can be compiled to JS for now but in future other language would be supported
