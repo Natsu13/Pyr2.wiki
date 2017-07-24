@@ -17,3 +17,7 @@ if you don't define it, it's stay dynamic and calculated by first return type,
 if first return type is string then all other return types must be string!
 
 You can return void but then you can you only return; without the return value!
+
+You can simply map external function to pyr like this for JavaScrip alert
+
+`external function alert(string message) -> void;`
