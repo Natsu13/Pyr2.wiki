@@ -1,3 +1,4 @@
 * int
 * string
 * null
+* bool
