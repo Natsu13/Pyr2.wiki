@@ -5,3 +5,8 @@
 * static	- function modifer, can be use without instance
 * void		- return type void
 * external	- define external function
+* if
+* elseif
+* else
+* true
+* false
