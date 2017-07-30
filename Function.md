@@ -21,3 +21,18 @@ You can return void but then you can you only return; without the return value!
 You can simply map external function to pyr like this for JavaScrip alert
 
 `external function alert(string message) -> void;`
+
+## Overriding function
+Yes you can override functions like in other languages
+For example override string class with some tets function like this
+
+```
+function string.Test() -> string {
+	return "Test";
+}
+```
+then you can use 
+```
+string test = "ahoj";
+test.Test();
+```
