@@ -3,9 +3,9 @@ There is soo many operators but like in other programing languages
 * !=
 * &&
 * ||
-* +
-* -
-* *
+* \+
+* \-
+* \*
 * /
 
 More comming soon 👍 
