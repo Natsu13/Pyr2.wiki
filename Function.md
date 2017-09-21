@@ -36,3 +36,13 @@ then you can use
 string test = "ahoj";
 test.Test();
 ```
+
+You can define default value for arguments
+```
+function range(int start, int end, int step = 1) -> Range { return new Range(start, end, step); }
+```
+
+You can too overide function with same name like this
+```
+function range(int end) -> Range { return new Range(0, end); }
+```
