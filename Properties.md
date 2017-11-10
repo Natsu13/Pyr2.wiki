@@ -24,3 +24,23 @@ Obsolete.prototype.Property$Message = {
     }
   }
 ```
+
+you can write empty Properties too!
+
+```
+string Message => {get; set;}
+```
+
+then output would like this
+
+```
+Obsolete.prototype.Property$Message = {
+    $value: '',
+    get: function(){
+      return this.$value;
+    },
+    set: function(value){
+      this.$value = value;
+    }
+  }
+```
