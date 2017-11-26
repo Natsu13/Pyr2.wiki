@@ -47,7 +47,7 @@ You can too overide function with same name like this
 function range(int end) -> Range { return new Range(0, end); }
 ```
 
-##Anonymous function
+## Anonymous function
 Here is two way to do it
 Old...
 ```
