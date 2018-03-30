@@ -1,12 +1,26 @@
 There is soo many operators but like in other programing languages
-* ==
-* !=
-* &&
-* ||
-* \+
-* \-
-* \*
-* /
+
+| Operator | Example of use | explanation |
+| --- | --- | |
+| == | a == b | |
+| != | a != b | |
+| && | a && b | |
+| || | a || b | |
+| > | a > b | |
+| < | a < b | |
+| + | a + b | |
+| - | a - b | |
+| ++ | a++ | |
+| -- | a-- | |
+| / | a / b | |
+| * | a * b | |
+| . | a.b() | |
+| new | new a() | |
+| return | return a | |
+| call | a() | |
+| get | a | get value from variable |
+| is | a is int | |
+| .. | [1..5] | create **Range** contructor in pyr `range(0, 5);` |
 
 More comming soon 👍 
 
