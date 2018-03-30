@@ -1,26 +1,26 @@
 There is soo many operators but like in other programing languages
 
-| Operator | Example of use | explanation                                       |
-|----------|----------------|---------------------------------------------------|
-| ==       | a == b         |                                                   |
-| !=       | a != b         |                                                   |
-| &&       | a && b         |                                                   |
-| \|\|     | a \|\| b       |                                                   |
-| >        | a > b          |                                                   |
-| <        | a < b          |                                                   |
-| +        | a + b          |                                                   |
-| -        | a - b          |                                                   |
-| ++       | a++            |                                                   |
-| --       | a--            |                                                   |
-| /        | a / b          |                                                   |
-| *        | a * b          |                                                   |
-| .        | a.b()          |                                                   |
-| new      | new a()        |                                                   |
-| return   | return a       |                                                   |
-| call     | a()            |                                                   |
-| get      | a              | get value from variable                           |
-| is       | a is int       |                                                   |
-| ..       | [1..5]         | create **Range** contructor in pyr `range(0, 5);` |
+| Operator | Example of use | Explanation                                       | Override name |
+|----------|----------------|---------------------------------------------------|---------------|
+| ==       | a == b         |                                                   | equal         |
+| !=       | a != b         |                                                   | equal         |
+| &&       | a && b         |                                                   | and           |
+| \|\|     | a \|\| b       |                                                   | or            |
+| >        | a > b          |                                                   | compareTo     |
+| <        | a < b          |                                                   | compareTo     |
+| +        | a + b          |                                                   | plus          |
+| -        | a - b          |                                                   | minus         |
+| ++       | a++            |                                                   | inc           |
+| --       | a--            |                                                   | dec           |
+| /        | a / b          |                                                   | divide        |
+| *        | a * b          |                                                   | multiple      |
+| .        | a.b()          |                                                   | dot           |
+| new      | new a()        |                                                   | new           |
+| return   | return a       |                                                   | return        |
+| call     | a()            |                                                   | invoke        |
+| get      | a              | get value from variable                           | get           |
+| is       | a is int       |                                                   | is            |
+| ..       | [1..5]         | create **Range** contructor in pyr `range(0, 5);` | range         |
 
 ## Overriding operators
 Yes you can!
