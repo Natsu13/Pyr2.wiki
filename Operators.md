@@ -2,7 +2,6 @@ There is soo many operators but like in other programing languages
 
 | Operator | Example of use | explanation                                       |
 |----------|----------------|---------------------------------------------------|
-| ---      | ---            |                                                   |
 | ==       | a == b         |                                                   |
 | !=       | a != b         |                                                   |
 | &&       | a && b         |                                                   |
