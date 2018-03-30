@@ -22,3 +22,23 @@
 * dynamic
 * declare
 * import
+
+```
+            NONE, ERROR, EOF, NULL,
+            INTEGER, STRING, REAL, BOOL, AUTO,
+            COMMA, SEMI, DOT, COLON, IS, THREEDOT, AS,
+            PLUS, MINUS, MUL, DIV, ASIGN, NEW, RETURN, INC, DEC,
+            CLASS, ID, FUNCTION, INTERFACE, LAMBDA, 
+            NEWCLASS, NEWFUNCTION, NEWINTERFACE, NEWLAMBDA,
+            LPAREN, RPAREN, BEGIN, END, VAR, DEFINERETURN, CALL, LSQUARE, RSQUARE, 
+            STATIC, VOID, EXTERNAL, OPERATOR, DYNAMIC, DECLARE,
+            IF, ELSE, ELSEIF, FOR, WHILE,
+            EQUAL, NOTEQUAL, AND, OR, MORE, LESS, 
+            TRUE, FALSE,
+            IN, GET,
+            IMPORT, SET,
+            DELEGATE,
+            PROPERTIES,
+            TWODOT,
+            RANGE
+```
