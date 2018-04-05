@@ -59,3 +59,15 @@ New!
 qqq = (x) => { return x == "test"; };
 qqq("test");
 ```
+
+## Inline function
+Just write this
+```
+inline function hello(string message){
+  print(message);
+  if(1 > 10){
+    print("This is alwais false!");
+  }
+}
+```
+this will copy body of function whenever you call it! Just like normal inline function.
