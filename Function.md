@@ -48,6 +48,8 @@ function range(int end) -> Range { return new Range(0, end); }
 ```
 
 ## Anonymous function
+[Lambda functions](https://github.com/Natsu13/Pyr2/wiki/Lambda)
+
 Here is two way to do it
 Old...
 ```
